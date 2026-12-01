@@ -1,0 +1,28 @@
+name: 南京花园
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyrus-garden
+  cancel-in-progress: false
+
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: yuki4266/living-scene@f2613767bd0f57f57ab22a8b1501d1fbc02f3efb # v1
+        with:
+          lat: "32.06"
+          lon: "118.80"
+          tz: Asia/Shanghai
+          hemisphere: north
+          header: assets/bloom-header.svg
+          out-dir: assets
+          sky: "false"
+          commit-message: "更新南京花园：{state}"
