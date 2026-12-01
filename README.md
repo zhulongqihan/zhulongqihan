@@ -13,6 +13,51 @@
 <a href="http://cyruszhang.online"><img src="assets/blog.svg" alt="个人博客"></a> &nbsp; <a href="http://cyruszhang.online/showcase"><img src="assets/projects.svg" alt="作品集"></a> &nbsp; <a href="https://zhulongqihan.github.io/archives/"><img src="assets/archive.svg" alt="旧博客归档"></a>
 </p>
 
+## 技术花圃
+
+<div align="center">
+<p align="center">
+<img src="assets/tech/group-ai.svg" alt="AI 与检索">
+<a href="https://github.com/zhulongqihan/AeroFlow-Sentinel/blob/main/pom.xml" title="MCP · AeroFlow-Sentinel"><img src="assets/tech/mcp.svg" alt="MCP"></a>
+<a href="https://github.com/zhulongqihan/AeroFlow-Sentinel/blob/main/pom.xml" title="Spring AI · AeroFlow-Sentinel"><img src="assets/tech/spring-ai.svg" alt="Spring AI"></a>
+<a href="https://github.com/zhulongqihan/api-migration-experiment/blob/main/requirements.txt" title="PyTorch · api-migration-experiment"><img src="assets/tech/pytorch.svg" alt="PyTorch"></a>
+<a href="https://github.com/zhulongqihan/api-migration-experiment/blob/main/requirements.txt" title="Transformers · api-migration-experiment"><img src="assets/tech/transformers.svg" alt="Transformers"></a>
+<a href="https://github.com/zhulongqihan/AeroFlow-Sentinel/blob/main/src/main/java/io/github/zhulongqihan/aeroflow/sentinel/service/RagService.java" title="RAG · AeroFlow-Sentinel"><img src="assets/tech/rag.svg" alt="RAG"></a>
+</p>
+<p align="center">
+<img src="assets/tech/group-backend.svg" alt="后端">
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/backend/pom.xml" title="Java · my-blog"><img src="assets/tech/java.svg" alt="Java"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/backend/pom.xml" title="Spring Boot · my-blog"><img src="assets/tech/spring-boot.svg" alt="Spring Boot"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/backend/pom.xml" title="Spring Security · my-blog"><img src="assets/tech/spring-security.svg" alt="Spring Security"></a>
+<a href="https://github.com/zhulongqihan/ai-travel-planner/blob/main/backend/main.py" title="Python · ai-travel-planner"><img src="assets/tech/python.svg" alt="Python"></a>
+<a href="https://github.com/zhulongqihan/ai-travel-planner/blob/main/backend/main.py" title="FastAPI · ai-travel-planner"><img src="assets/tech/fastapi.svg" alt="FastAPI"></a>
+</p>
+<p align="center">
+<img src="assets/tech/group-web.svg" alt="网页界面">
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/frontend/package.json" title="React · my-blog"><img src="assets/tech/react.svg" alt="React"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/admin-frontend/package.json" title="Vue.js · my-blog"><img src="assets/tech/vuejs.svg" alt="Vue.js"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/frontend/package.json" title="TypeScript · my-blog"><img src="assets/tech/typescript.svg" alt="TypeScript"></a>
+<a href="https://github.com/zhulongqihan/Focused-Moment/blob/main/app/package.json" title="SolidJS · Focused-Moment"><img src="assets/tech/solidjs.svg" alt="SolidJS"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/frontend/package.json" title="Vite · my-blog"><img src="assets/tech/vite.svg" alt="Vite"></a>
+</p>
+<p align="center">
+<img src="assets/tech/group-desktop.svg" alt="桌面应用">
+<a href="https://github.com/zhulongqihan/Memento/blob/feature/v1.0.0-desktop/src-tauri/Cargo.toml" title="Tauri · Memento"><img src="assets/tech/tauri.svg" alt="Tauri"></a>
+<a href="https://github.com/zhulongqihan/CodexContextViewer/blob/main/src-tauri/src/collectors.rs" title="Rust · CodexContextViewer"><img src="assets/tech/rust.svg" alt="Rust"></a>
+<a href="https://github.com/zhulongqihan/Memento/blob/feature/v1.0.0-desktop/src/data/sqlite-database.ts" title="SQLite · Memento"><img src="assets/tech/sqlite.svg" alt="SQLite"></a>
+<a href="https://github.com/zhulongqihan/photo-watermark-2/blob/main/app/main.py" title="PySide6 · photo-watermark-2"><img src="assets/tech/pyside6.svg" alt="PySide6"></a>
+<a href="https://github.com/zhulongqihan/photo-watermark-2/blob/main/app/watermarking.py" title="Pillow · photo-watermark-2"><img src="assets/tech/pillow.svg" alt="Pillow"></a>
+</p>
+<p align="center">
+<img src="assets/tech/group-data.svg" alt="数据与部署">
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/docker-compose.yml" title="MySQL · my-blog"><img src="assets/tech/mysql.svg" alt="MySQL"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/docker-compose.yml" title="Redis · my-blog"><img src="assets/tech/redis.svg" alt="Redis"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/backend/src/main/java/com/myblog/config/RabbitMQConfig.java" title="RabbitMQ · my-blog"><img src="assets/tech/rabbitmq.svg" alt="RabbitMQ"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/docker-compose.yml" title="Docker Compose · my-blog"><img src="assets/tech/docker-compose.svg" alt="Docker Compose"></a>
+<a href="https://github.com/zhulongqihan/my-blog/blob/main/docker/nginx/nginx.conf" title="NGINX · my-blog"><img src="assets/tech/nginx.svg" alt="NGINX"></a>
+</p>
+</div>
+
 ## 仓库导航 · 9 个分类
 
 | 作品与应用 | 开发与学习 | 站点与其他 |

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="32" viewBox="0 0 66 32" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+  <title>Pillow</title>
+  <style>g,text{fill:#a63e24}rect{stroke:#dc6948;fill:#fff8f4}@media(prefers-color-scheme:dark){g,text{fill:#ffb097}rect{stroke:#cc745d;fill:#2c201d}}</style>
+  <rect x="1" y="3.5" width="64" height="25" rx="12.5" stroke-width="1.35"/>
+  <text x="33" text-anchor="middle" y="20.5" font-size="13" font-weight="600">Pillow</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="32" viewBox="0 0 86 32" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+  <title>NGINX</title>
+  <style>g,text{fill:#a63e24}rect{stroke:#dc6948;fill:#fff8f4}@media(prefers-color-scheme:dark){g,text{fill:#ffb097}rect{stroke:#cc745d;fill:#2c201d}}</style>
+  <rect x="1" y="3.5" width="84" height="25" rx="12.5" stroke-width="1.35"/>
+  <g transform="translate(11 8.5) scale(.625)"><path d="M12 0L1.605 6v12L12 24l10.395-6V6L12 0zm6 16.59c0 .705-.646 1.29-1.529 1.29-.631 0-1.351-.255-1.801-.81l-6-7.141v6.66c0 .721-.57 1.29-1.274 1.29H7.32c-.721 0-1.29-.6-1.29-1.29V7.41c0-.705.63-1.29 1.5-1.29.646 0 1.38.255 1.83.81l5.97 7.141V7.41c0-.721.6-1.29 1.29-1.29h.075c.72 0 1.29.6 1.29 1.29v9.18H18z"/></g>
+  <text x="31" y="20.5" font-size="13" font-weight="600">NGINX</text>
+</svg>
