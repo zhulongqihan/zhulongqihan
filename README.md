@@ -15,6 +15,8 @@
 
 ## 技术花圃
 
+航班搜索突然变慢，该先看哪条日志、哪项指标，又该翻哪份处置手册？我在 AeroFlow 里把这几步串成了一份排查报告。想看我怎么写 Java 后端，可以从[这段巡检代码](https://github.com/zhulongqihan/AeroFlow-Sentinel/blob/main/src/main/java/io/github/zhulongqihan/aeroflow/sentinel/service/FlightGuardV2Service.java)读起。
+
 <div align="center">
 <p align="center">
 <img src="assets/tech/group-ai.svg" alt="AI 与检索">
@@ -58,13 +60,15 @@
 </p>
 </div>
 
-## 仓库导航 · 9 个分类
+## 仓库导航
 
-| 作品与应用 | 开发与学习 | 站点与其他 |
-| --- | --- | --- |
-| [游戏](https://github.com/search?q=user%3Azhulongqihan+topic%3Agame&type=repositories) | [开发者工具](https://github.com/search?q=user%3Azhulongqihan+topic%3Adeveloper-tools&type=repositories) | [个人网站](https://github.com/search?q=user%3Azhulongqihan+topic%3Apersonal-website&type=repositories) |
-| [AI 应用](https://github.com/search?q=user%3Azhulongqihan+topic%3Aai-application&type=repositories) | [研究与论文](https://github.com/search?q=user%3Azhulongqihan+topic%3Aresearch&type=repositories) | [上游 Fork](https://github.com/search?q=user%3Azhulongqihan+topic%3Aupstream-fork+fork%3Aonly&type=repositories) |
-| [生活与效率工具](https://github.com/search?q=user%3Azhulongqihan+topic%3Apersonal-tools&type=repositories) | [课程与学习](https://github.com/search?q=user%3Azhulongqihan+topic%3Alearning-resources&type=repositories) | [空仓库](https://github.com/search?q=user%3Azhulongqihan+topic%3Aempty-repository&type=repositories) |
+| 方向 | 入口 |
+| --- | --- |
+| 作品与应用 | [游戏](https://github.com/search?q=user%3Azhulongqihan+topic%3Agame&type=repositories) · [AI 应用](https://github.com/search?q=user%3Azhulongqihan+topic%3Aai-application&type=repositories) · [生活与效率工具](https://github.com/search?q=user%3Azhulongqihan+topic%3Apersonal-tools&type=repositories) |
+| 开发与学习 | [开发者工具](https://github.com/search?q=user%3Azhulongqihan+topic%3Adeveloper-tools&type=repositories) · [研究与论文](https://github.com/search?q=user%3Azhulongqihan+topic%3Aresearch&type=repositories) · [课程与学习](https://github.com/search?q=user%3Azhulongqihan+topic%3Alearning-resources&type=repositories) |
+| 站点与开源 | [个人网站](https://github.com/search?q=user%3Azhulongqihan+topic%3Apersonal-website&type=repositories) · [我参与过的开源项目](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Azhulongqihan+org%3AMaaAssistantArknights&type=pullrequests) |
+
+我给 MAA 官网修过一个下载页的小问题。有些浏览器拒绝提供系统信息，页面就一直停在“正在匹配系统架构”。我让它在这种情况下换一种方式继续识别。[看这次已合并的修复](https://github.com/MaaAssistantArknights/maa-website/pull/230)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/garden-footer-night.svg">
